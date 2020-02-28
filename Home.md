@@ -15,3 +15,9 @@
    * 未記入
  * Val作業場所
    * reloadhistory.html
+
+## 完全保存版scssの導入手順
+1. rubyをINSTALL ( https://rubyinstaller.org/downloads/ )
+1. scssをINSTALL  `$ gem install sass`
+1. cd でカレントディレクトリをvalab に移動
+1. `sass --watch scss:css`  で自動コンパイルを起動
