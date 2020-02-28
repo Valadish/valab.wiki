@@ -21,3 +21,4 @@
 1. scssをINSTALL  `$ gem install sass`
 1. cd でカレントディレクトリをvalab に移動
 1. `sass --watch scss:css`  で自動コンパイルを起動
+* ※コーディング作業時は必ず自動コンパイル状態にする
