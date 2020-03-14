@@ -18,7 +18,7 @@
    * reloadhistory.html
 
 ## 完全保存版scssの導入手順
-1. rubyをINSTALL ( https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-2.6.5-1/rubyinstaller-2.6.5-1-x64.exe )
+1. rubyをINSTALL ( [ダウンロードリンク](https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-2.6.5-1/rubyinstaller-2.6.5-1-x64.exe) )
 1. scssをINSTALL  `$ gem install sass`
 1. cd でカレントディレクトリをvalab に移動
 1. `sass --watch scss:css`  で自動コンパイルを起動
