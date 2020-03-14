@@ -11,6 +11,12 @@
 
 ## 作業上の注意点
 * 自分が作業している場所はこのページの項目を更新して他管理者と被っていないことを確認、アピールする。
+example
+```html
+<!-- ナビゲーションバー -->
+<nav id="navbar_items" class="navbar navbar-expand-md navbar-dark sticky-top"></nav>
+```
+## 作業割当
  * モス作業場所
    - [x] ナビバー
    - [x] メインビジュアル
