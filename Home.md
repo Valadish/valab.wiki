@@ -18,6 +18,7 @@
    - [ ] リンクページ作成
  * Val作業場所
    * reloadhistory.html
+   * character.html
 
 ## 完全保存版scssの導入手順
 1. rubyをINSTALL ( [ダウンロードリンク](https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-2.6.5-1/rubyinstaller-2.6.5-1-x64.exe) )
